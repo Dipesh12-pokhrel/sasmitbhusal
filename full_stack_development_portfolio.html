@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Junior Full Stack Developer learning portfolio showcasing HTML, CSS, Bootstrap and JavaScript.">
+  <title>Full Stack Development | Learning Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root { --ink:#172033; --muted:#64748b; --brand:#6558d3; --soft:#f4f5fb; }
+    html { scroll-behavior:smooth; }
+    body { color:var(--ink); background:#fbfcff; font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif; line-height:1.65; }
+    .navbar { background:rgba(255,255,255,.94); backdrop-filter:blur(12px); border-bottom:1px solid #e8eaf2; }
+    .brand-mark { width:34px;height:34px;display:inline-grid;place-items:center;border-radius:10px;background:var(--brand);color:#fff;font-weight:800;margin-right:9px; }
+    .hero { background:radial-gradient(circle at 85% 20%,#dedaff 0,transparent 28%),linear-gradient(135deg,#f5f4ff,#fff 60%); padding:6.5rem 0 5rem; }
+    .eyebrow { color:var(--brand);font-weight:750;letter-spacing:.12em;text-transform:uppercase;font-size:.76rem; }
+    h1 { letter-spacing:-.045em;font-weight:800; }
+    h2 { letter-spacing:-.03em;font-weight:780; }
+    .section { padding:5rem 0; scroll-margin-top:78px; }
+    .section:nth-of-type(even) { background:#f7f8fc; }
+    .section-number { color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:.1em; }
+    .panel,.demo-card { background:#fff;border:1px solid #e8eaf2;border-radius:18px;padding:1.4rem;box-shadow:0 8px 30px rgba(25,35,65,.045); }
+    .tag { display:inline-block;padding:.28rem .65rem;border-radius:999px;background:#eeecff;color:#5144bd;font-size:.78rem;font-weight:650;margin:.18rem .15rem .18rem 0; }
+    pre { background:#111827;color:#e5e7eb;border-radius:12px;padding:1rem;overflow:auto;font-size:.83rem;line-height:1.55; }
+    code { color:#6d5ce7; }
+    pre code { color:inherit; }
+    .demo-label { font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.65rem; }
+    .html-demo { border:1px solid #dbe1eb;border-radius:12px;padding:1.2rem;background:#fff; }
+    .html-demo h3 { color:#243b67;font-size:1.2rem;font-weight:750; }
+    .css-demo { border:2px solid #6558d3;border-radius:16px;background:linear-gradient(135deg,#f3f0ff,#fff);padding:1.25rem; }
+    .css-demo .sample-button { border:0;border-radius:9px;background:#6558d3;color:white;padding:.65rem 1rem;font-weight:650;box-shadow:0 5px 12px #6558d344; }
+    .mini-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:.55rem; }
+    .mini-grid div { background:#e9e7ff;border-radius:9px;text-align:center;padding:.9rem .3rem;font-weight:700;color:#5144bd; }
+    .counter-value { font-size:2.5rem;font-weight:800;color:var(--brand);font-variant-numeric:tabular-nums; }
+    .task-list li { display:flex;align-items:center;gap:.5rem;padding:.35rem 0; }
+    .task-list li.done span { text-decoration:line-through;color:#8993a4; }
+    .footer { background:#151b2c;color:#cbd5e1;padding:2.2rem 0; }
+    .footer strong { color:#fff; }
+    .muted { color:var(--muted); }
+    @media(max-width:767px){ .hero{padding:5rem 0 3.5rem}.section{padding:3.5rem 0}.mini-grid{grid-template-columns:1fr 1fr} }
+  </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#home"><span class="brand-mark">FS</span>Developer Portfolio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#fullstack">Full Stack</a></li>
+        <li class="nav-item"><a class="nav-link" href="#html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="#css">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="#bootstrap">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link" href="#javascript">JavaScript</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-8">
+        <div class="eyebrow mb-3">Learning portfolio · Junior full stack developer</div>
+        <h1 class="display-3 mb-3">Building for the <span style="color:#6558d3">web,</span> from front to back.</h1>
+        <p class="lead muted mb-4">This portfolio presents my understanding of full stack development and the core front-end technologies: HTML, CSS, Bootstrap and JavaScript. Each section includes a practical demonstration and an explanation of the concepts used.</p>
+        <a class="btn btn-primary btn-lg me-2" style="background:#6558d3;border-color:#6558d3" href="#fullstack">Explore portfolio</a>
+        <a class="btn btn-outline-dark btn-lg" href="#javascript">View live demos</a>
+      </div>
+      <div class="col-lg-4">
+        <div class="panel">
+          <div class="eyebrow mb-2">Technologies covered</div>
+          <div class="d-flex flex-wrap">
+            <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Bootstrap 5</span><span class="tag">JavaScript</span><span class="tag">Responsive design</span><span class="tag">DOM</span>
+          </div>
+          <hr>
+          <p class="mb-1 fw-semibold">Portfolio objective</p>
+          <p class="small muted mb-0">Demonstrate the ability to structure, style and add interactivity to a responsive web interface, while understanding how front-end and back-end components work together.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="section" id="fullstack">
+ <div class="container">
+  <div class="section-number mb-2">01 / OVERVIEW</div>
+  <h2 class="display-5 mb-3">What is full stack development?</h2>
+  <p class="lead muted col-lg-10">Full stack development is the process of building and maintaining both the client-facing front end and the server-side back end of a web application, including the database and the connections between these layers.</p>
+  <div class="row g-3 mt-2">
+   <div class="col-md-4"><div class="panel h-100"><span class="tag">Front end</span><h3 class="h5 mt-2">What users see</h3><p class="muted mb-0">The interface displayed in a browser. HTML provides structure, CSS controls presentation, and JavaScript adds behaviour and interaction.</p></div></div>
+   <div class="col-md-4"><div class="panel h-100"><span class="tag">Back end</span><h3 class="h5 mt-2">What happens on the server</h3><p class="muted mb-0">Server-side code handles business rules, authentication, validation and requests. Common technologies include Node.js, Python, Java, PHP and .NET.</p></div></div>
+   <div class="col-md-4"><div class="panel h-100"><span class="tag">Database</span><h3 class="h5 mt-2">Where information lives</h3><p class="muted mb-0">A database stores and retrieves application data. Examples include MySQL, PostgreSQL and MongoDB.</p></div></div>
+  </div>
+  <div class="panel mt-4">
+   <div class="demo-label">Demonstration · Typical request flow</div>
+   <div class="row g-2 text-center align-items-stretch">
+    <div class="col-md-3"><div class="p-3 rounded-3 h-100" style="background:#eeecff"><strong>1. Browser</strong><p class="small mb-0">User submits a form or clicks a button.</p></div></div>
+    <div class="col-md-1 d-flex align-items-center justify-content-center fs-3 muted">→</div>
+    <div class="col-md-3"><div class="p-3 rounded-3 h-100" style="background:#e8f4ff"><strong>2. Server / API</strong><p class="small mb-0">Receives the request and applies application logic.</p></div></div>
+    <div class="col-md-1 d-flex align-items-center justify-content-center fs-3 muted">→</div>
+    <div class="col-md-3"><div class="p-3 rounded-3 h-100" style="background:#e9f8ef"><strong>3. Database</strong><p class="small mb-0">Stores or returns the required information.</p></div></div>
+   </div>
+   <p class="small muted mt-3 mb-0">The server then sends a response to the browser, which updates what the user sees. This diagram illustrates the architecture; it is not a live server connection.</p>
+  </div>
+  <h3 class="h5 mt-4">My understanding</h3>
+  <p>A full stack developer needs to understand how each layer communicates. For example, in a registration feature, the front end collects the user's details, the back end validates the information, and the database stores the account. Security, accessibility, testing and maintainability are important throughout the process.</p>
+ </div>
+</section>
+
+<section class="section" id="html">
+ <div class="container">
+  <div class="section-number mb-2">02 / STRUCTURE</div>
+  <h2 class="display-5 mb-3">HTML</h2>
+  <p class="lead muted col-lg-10">HTML (HyperText Markup Language) is the standard markup language used to define the structure and meaning of content on a web page. It uses elements represented by tags.</p>
+  <div class="row g-4 mt-1">
+   <div class="col-lg-6">
+    <div class="demo-card h-100"><div class="demo-label">Code example</div>
+<pre><code>&lt;article&gt;
+  &lt;h3&gt;My first project&lt;/h3&gt;
+  &lt;p&gt;A simple project description.&lt;/p&gt;
+  &lt;a href="#contact"&gt;Contact me&lt;/a&gt;
+&lt;/article&gt;</code></pre>
+    <p class="muted small mb-0">The <code>article</code> element groups a self-contained piece of content. The heading identifies it, the paragraph describes it, and the anchor provides navigation.</p></div>
+   </div>
+   <div class="col-lg-6">
+    <div class="demo-card h-100"><div class="demo-label">Rendered HTML demonstration</div>
+     <div class="html-demo"><article><h3>My first project</h3><p>A simple project description.</p><a href="#contact">Contact me</a></article></div>
+     <p class="muted small mt-3 mb-0">This is the browser-rendered result of the example. The link moves to the contact area at the bottom of this portfolio.</p>
+    </div>
+   </div>
+  </div>
+  <h3 class="h5 mt-4">Key concepts demonstrated</h3>
+  <ul><li><strong>Semantic elements:</strong> elements such as <code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code> and <code>article</code> describe the purpose of content.</li><li><strong>Attributes:</strong> attributes such as <code>href</code>, <code>src</code>, <code>alt</code> and <code>class</code> provide additional information.</li><li><strong>Forms:</strong> input elements collect information from users, while labels improve usability and accessibility.</li><li><strong>Accessibility:</strong> meaningful headings, labels, alternative text and semantic structure help more people use a website.</li></ul>
+  <div class="panel mt-3"><div class="demo-label">Try it · HTML form example</div>
+   <form onsubmit="event.preventDefault(); document.getElementById('htmlMessage').textContent='Thank you, ' + document.getElementById('visitorName').value + '! Your sample form was submitted in this browser.';">
+    <label for="visitorName" class="form-label">Your name</label><input class="form-control mb-2" id="visitorName" required placeholder="Enter your name">
+    <button class="btn btn-dark" type="submit">Submit sample form</button>
+    <p id="htmlMessage" class="small text-success mt-2 mb-0" aria-live="polite"></p>
+   </form>
+   <p class="small muted mt-2 mb-0">This demonstration uses HTML form controls and browser-side JavaScript for a sample response; it does not send data to a server.</p>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="css">
+ <div class="container">
+  <div class="section-number mb-2">03 / PRESENTATION</div>
+  <h2 class="display-5 mb-3">CSS</h2>
+  <p class="lead muted col-lg-10">CSS (Cascading Style Sheets) controls how HTML content looks. It defines colours, typography, spacing, borders, layout and responsive behaviour, separating presentation from document structure.</p>
+  <div class="row g-4 mt-1">
+   <div class="col-lg-6"><div class="demo-card h-100"><div class="demo-label">CSS code example</div>
+<pre><code>.profile-card {
+  padding: 1.25rem;
+  border: 2px solid #6558d3;
+  border-radius: 16px;
+  background: #f3f0ff;
+}
+
+.profile-card button:hover {
+  transform: translateY(-2px);
+}</code></pre>
+   <p class="small muted mb-0">The class selector targets the card. The declarations add spacing, a border, rounded corners and a background. The hover rule changes the button when a pointer is over it.</p></div></div>
+   <div class="col-lg-6"><div class="demo-card h-100"><div class="demo-label">Rendered CSS demonstration</div>
+    <div class="css-demo"><h3 class="h5 fw-bold">Styled profile card</h3><p class="mb-3">CSS makes this content clearer and more visually engaging.</p><button class="sample-button">Hover over me</button></div>
+    <p class="small muted mt-3 mb-0">Move the pointer over the button to see its hover effect. The page also uses CSS Grid/Flexbox, spacing and a mobile media query.</p>
+   </div></div>
+  </div>
+  <h3 class="h5 mt-4">Key concepts demonstrated</h3>
+  <ul><li><strong>Selectors and declarations:</strong> selectors target HTML elements; properties and values define their appearance.</li><li><strong>Box model:</strong> content, padding, border and margin determine an element's size and spacing.</li><li><strong>Flexbox and Grid:</strong> layout systems arrange content in rows, columns and responsive grids.</li><li><strong>Responsive design:</strong> media queries adapt layouts for different screen sizes.</li><li><strong>Pseudo-classes:</strong> states such as <code>:hover</code> and <code>:focus</code> provide visual feedback.</li></ul>
+ </div>
+</section>
+
+<section class="section" id="bootstrap">
+ <div class="container">
+  <div class="section-number mb-2">04 / FRAMEWORK</div>
+  <h2 class="display-5 mb-3">Bootstrap Framework</h2>
+  <p class="lead muted col-lg-10">Bootstrap is a front-end framework that provides a responsive grid, reusable CSS classes and ready-made components. It helps developers build consistent interfaces faster without writing every style from scratch.</p>
+  <div class="row g-4 mt-1">
+   <div class="col-lg-6"><div class="demo-card h-100"><div class="demo-label">Bootstrap code example</div>
+<pre><code>&lt;div class="row g-3"&gt;
+  &lt;div class="col-md-6"&gt;
+    &lt;div class="card p-3"&gt;
+      &lt;h3 class="h5"&gt;Responsive card&lt;/h3&gt;
+      &lt;p&gt;Content goes here.&lt;/p&gt;
+      &lt;button class="btn btn-primary"&gt;
+        Learn more
+      &lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+   <p class="small muted mb-0"><code>row</code> and <code>col-md-6</code> create a responsive grid. The <code>card</code>, spacing and <code>btn</code> classes provide common component styling.</p></div></div>
+   <div class="col-lg-6"><div class="demo-card h-100"><div class="demo-label">Rendered Bootstrap demonstration</div>
+    <div class="row g-3"><div class="col-md-6"><div class="card h-100"><div class="card-body"><h3 class="h5">Responsive card</h3><p class="card-text">This card uses Bootstrap's component and utility classes.</p><button class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#bootstrapMore">Learn more</button><div class="collapse mt-2" id="bootstrapMore"><p class="small mb-0">Bootstrap helps create consistent layouts and components.</p></div></div></div></div><div class="col-md-6"><div class="card h-100"><div class="card-body"><h3 class="h5">Grid example</h3><p class="card-text">Resize the browser to see the columns stack on smaller screens.</p><span class="badge text-bg-success">Responsive</span></div></div></div></div>
+    <p class="small muted mt-3 mb-0">Select “Learn more” to expand the Bootstrap collapse component. Resize the browser to test the responsive grid.</p>
+   </div></div>
+  </div>
+  <h3 class="h5 mt-4">Key concepts demonstrated</h3>
+  <ul><li><strong>Grid system:</strong> the 12-column layout uses containers, rows and columns to organise content.</li><li><strong>Breakpoints:</strong> classes such as <code>col-md-6</code> apply layout rules at defined screen widths.</li><li><strong>Components:</strong> cards, buttons, navigation bars, alerts and collapsible content provide reusable interface patterns.</li><li><strong>Utility classes:</strong> classes such as <code>mt-3</code>, <code>p-3</code>, <code>d-flex</code> and <code>text-center</code> quickly adjust styling.</li></ul>
+  <p class="small muted">Bootstrap is loaded from its official jsDelivr CDN in this portfolio, so an internet connection is needed for its framework styling and interactive component.</p>
+ </div>
+</section>
+
+<section class="section" id="javascript">
+ <div class="container">
+  <div class="section-number mb-2">05 / INTERACTIVITY</div>
+  <h2 class="display-5 mb-3">JavaScript</h2>
+  <p class="lead muted col-lg-10">JavaScript is a programming language that makes web pages interactive. It can respond to user events, validate input, update the Document Object Model (DOM), and communicate with APIs and back-end services.</p>
+  <div class="row g-4 mt-1">
+   <div class="col-lg-6"><div class="demo-card h-100"><div class="demo-label">JavaScript code example</div>
+<pre><code>const button = document.querySelector("#add");
+const output = document.querySelector("#count");
+let count = 0;
+
+button.addEventListener("click", () =&gt; {
+  count += 1;
+  output.textContent = count;
+});</code></pre>
+   <p class="small muted mb-0">The script selects elements from the page, listens for a click event, updates a variable and changes the text displayed in the DOM.</p></div></div>
+   <div class="col-lg-6"><div class="demo-card h-100"><div class="demo-label">Live JavaScript demonstration · Counter</div>
+    <div class="text-center py-3"><div class="counter-value" id="count">0</div><p class="muted small">Button clicks: <span id="clickText">0</span></p><button class="btn btn-primary me-2" id="add">Increase</button><button class="btn btn-outline-secondary" id="reset">Reset</button></div>
+    <p class="small muted mb-0">Click Increase to update the number without reloading the page. Reset returns it to zero.</p>
+   </div></div>
+  </div>
+  <div class="panel mt-4"><div class="demo-label">Second live demonstration · Simple task list</div>
+   <form id="taskForm" class="row g-2"><div class="col-sm-9"><label for="taskInput" class="visually-hidden">New task</label><input id="taskInput" class="form-control" placeholder="Add a task, e.g. Practise JavaScript" maxlength="80" required></div><div class="col-sm-3 d-grid"><button class="btn btn-dark" type="submit">Add task</button></div></form>
+   <ul id="tasks" class="task-list list-unstyled mt-3 mb-1"><li class="muted small">Your tasks will appear here.</li></ul>
+   <p class="small muted mt-2 mb-0">Add a task, then select its checkbox to mark it complete. Use Remove to delete it. This example stores tasks only in the current page session.</p>
+  </div>
+  <h3 class="h5 mt-4">Key concepts demonstrated</h3>
+  <ul><li><strong>Variables and data:</strong> <code>let</code> and <code>const</code> store values that a program uses.</li><li><strong>Functions and events:</strong> functions group reusable instructions; event listeners respond to actions such as clicks and form submissions.</li><li><strong>DOM manipulation:</strong> JavaScript can select elements and update their text, attributes or structure.</li><li><strong>Validation:</strong> browser-side checks can help users correct missing or invalid input; important validation must also happen on the server.</li><li><strong>APIs:</strong> JavaScript can use <code>fetch()</code> to request data from a server.</li></ul>
+ </div>
+</section>
+
+
+<section class="section" id="evidence">
+ <div class="container">
+  <div class="section-number mb-2">06 / DEVELOPMENT PRACTICE</div>
+  <h2 class="display-5 mb-3">How the technologies work together</h2>
+  <p class="lead muted col-lg-10">A real web application is not built from isolated technologies. The front end presents information and collects user input; JavaScript manages interaction and requests; a back-end service validates and processes those requests; and a database stores persistent information.</p>
+  <div class="row g-3 mt-2">
+   <div class="col-md-6"><div class="panel h-100"><h3 class="h5">Example: contact form workflow</h3><ol class="mb-0"><li>HTML defines the form, labels and input fields.</li><li>CSS and Bootstrap provide layout, spacing and responsive styling.</li><li>JavaScript checks the input and can send it using <code>fetch()</code>.</li><li>The server validates the request again and applies business rules.</li><li>The database stores the message; the server returns a success or error response.</li></ol></div></div>
+   <div class="col-md-6"><div class="panel h-100"><h3 class="h5">Quality considerations</h3><ul class="mb-0"><li><strong>Accessibility:</strong> use semantic HTML, labels, keyboard access and visible focus states.</li><li><strong>Security:</strong> validate on the server, use HTTPS, protect credentials and avoid trusting client-side input.</li><li><strong>Performance:</strong> optimise images, reduce unnecessary scripts and load resources efficiently.</li><li><strong>Maintainability:</strong> use meaningful names, reusable components and consistent formatting.</li><li><strong>Testing:</strong> test interactions, validation, responsive layouts and error cases.</li></ul></div></div>
+  </div>
+  <div class="panel mt-4">
+   <div class="demo-label">Practical self-check · Responsive layout</div>
+   <p class="mb-2">Resize the browser window or open this portfolio on a phone. The navigation collapses, the grid columns stack at smaller breakpoints, and the content remains readable without horizontal scrolling.</p>
+   <p class="small muted mb-0">This portfolio demonstrates front-end behaviour in the browser. The sample form and task list do not connect to a real back-end or database; a production application would require those services.</p>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="contact">
+ <div class="container">
+  <div class="row g-4 align-items-center">
+   <div class="col-lg-8"><div class="section-number mb-2">PORTFOLIO SUMMARY</div><h2 class="display-5 mb-3">From structure to interaction</h2><p class="muted mb-0">Through these demonstrations, I have shown how HTML structures content, CSS styles it, Bootstrap accelerates responsive interface development, and JavaScript adds dynamic behaviour. Together, these technologies form an important foundation for front-end work within full stack development. My next learning goals are to build back-end services, connect applications to databases, write automated tests and deploy complete projects.</p></div>
+   <div class="col-lg-4"><div class="panel"><h3 class="h5">Portfolio owner</h3><p class="muted small">Replace the details below with your own information before submitting.</p><p class="mb-1"><strong>Student name:</strong> Sasmit Bhusal</p><p class="mb-1"><strong>Canvas ID:</strong> bj28kv</p><p class="mb-1"><strong>Module:</strong> CET138 Full Stack Development</p><p class="mb-0"><strong>Assessment:</strong> Assignment 1 – ePortfolio</p></div></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<section class="section" id="reflection">
+ <div class="container">
+  <div class="section-number mb-2">07 / REFLECTION</div>
+  <h2 class="display-5 mb-3">Learning reflection and next steps</h2>
+  <div class="row g-3">
+   <div class="col-lg-8"><p>I understand that HTML, CSS, Bootstrap and JavaScript have different but complementary responsibilities. HTML gives a page its structure and meaning. CSS controls the visual presentation and responsive layout. Bootstrap supplies a consistent set of responsive utilities and components. JavaScript adds logic and interaction by responding to events and updating the DOM.</p>
+   <p>Building the demonstrations helped me connect theory with practical browser behaviour. I can see how a form is structured, how styles affect its appearance, how a framework speeds up layout work, and how JavaScript changes content without reloading the page. I also recognise that client-side examples are not a substitute for server-side validation, secure APIs or persistent data storage.</p>
+   <p class="mb-0">My next steps are to develop a complete CRUD application, connect it to a relational database, implement secure authentication, write unit and integration tests, use Git for version control, and deploy the application. These steps will extend the front-end foundation demonstrated in this portfolio into full stack development.</p></div>
+   <div class="col-lg-4"><div class="panel h-100"><h3 class="h5">Further development goals</h3><ul class="mb-0"><li>Build RESTful APIs</li><li>Learn server-side development</li><li>Practise SQL and database design</li><li>Implement authentication securely</li><li>Use Git and collaborative workflows</li><li>Test and deploy a complete project</li></ul></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="references">
+ <div class="container">
+  <div class="section-number mb-2">REFERENCES</div>
+  <h2 class="display-5 mb-3">Documentation and learning resources</h2>
+  <p class="muted">The following official documentation was used as a reference for the technologies and examples presented in this portfolio.</p>
+  <ul>
+   <li>WHATWG (Living Standard). <em>HTML: The Living Standard.</em> <a href="https://html.spec.whatwg.org/" target="_blank" rel="noopener">https://html.spec.whatwg.org/</a></li>
+   <li>MDN Web Docs. <em>HTML: HyperText Markup Language.</em> <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/HTML</a></li>
+   <li>MDN Web Docs. <em>CSS: Cascading Style Sheets.</em> <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/CSS</a></li>
+   <li>Bootstrap. <em>Bootstrap 5.3 Documentation.</em> <a href="https://getbootstrap.com/docs/5.3/" target="_blank" rel="noopener">https://getbootstrap.com/docs/5.3/</a></li>
+   <li>MDN Web Docs. <em>JavaScript Guide.</em> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide</a></li>
+   <li>MDN Web Docs. <em>Document Object Model (DOM).</em> <a href="https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model</a></li>
+  </ul>
+ </div>
+</section>
+
+<section class="section" id="reflection">
+ <div class="container">
+  <div class="section-number mb-2">07 / REFLECTION</div>
+  <h2 class="display-5 mb-3">Learning reflection and next steps</h2>
+  <div class="row g-3">
+   <div class="col-lg-8"><p>I understand that HTML, CSS, Bootstrap and JavaScript have different but complementary responsibilities. HTML gives a page its structure and meaning. CSS controls the visual presentation and responsive layout. Bootstrap supplies a consistent set of responsive utilities and components. JavaScript adds logic and interaction by responding to events and updating the DOM.</p>
+   <p>Building the demonstrations helped me connect theory with practical browser behaviour. I can see how a form is structured, how styles affect its appearance, how a framework speeds up layout work, and how JavaScript changes content without reloading the page. I also recognise that client-side examples are not a substitute for server-side validation, secure APIs or persistent data storage.</p>
+   <p class="mb-0">My next steps are to develop a complete CRUD application, connect it to a relational database, implement secure authentication, write unit and integration tests, use Git for version control, and deploy the application. These steps will extend the front-end foundation demonstrated in this portfolio into full stack development.</p></div>
+   <div class="col-lg-4"><div class="panel h-100"><h3 class="h5">Further development goals</h3><ul class="mb-0"><li>Build RESTful APIs</li><li>Learn server-side development</li><li>Practise SQL and database design</li><li>Implement authentication securely</li><li>Use Git and collaborative workflows</li><li>Test and deploy a complete project</li></ul></div></div>
+  </div>
+ </div>
+</section>
+<footer class="footer"><div class="container d-flex flex-column flex-md-row justify-content-between gap-2"><div><strong>Full Stack Development Portfolio</strong><div class="small">A practical demonstration of core web development concepts.</div></div><div class="small">Created for academic and professional portfolio purposes.</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  const countOutput = document.getElementById('count');
+  const clickText = document.getElementById('clickText');
+  let count = 0;
+  document.getElementById('add').addEventListener('click', () => {
+    count += 1;
+    countOutput.textContent = count;
+    clickText.textContent = count;
+  });
+  document.getElementById('reset').addEventListener('click', () => {
+    count = 0;
+    countOutput.textContent = count;
+    clickText.textContent = count;
+  });
+
+  const taskForm = document.getElementById('taskForm');
+  const taskInput = document.getElementById('taskInput');
+  const taskList = document.getElementById('tasks');
+  taskForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const value = taskInput.value.trim();
+    if (!value) return;
+    const item = document.createElement('li');
+    const checkbox = document.createElement('input');
+    checkbox.type = 'checkbox';
+    checkbox.className = 'form-check-input';
+    checkbox.setAttribute('aria-label', 'Mark task complete');
+    const label = document.createElement('span');
+    label.textContent = value;
+    checkbox.addEventListener('change', () => item.classList.toggle('done', checkbox.checked));
+    const remove = document.createElement('button');
+    remove.type = 'button';
+    remove.className = 'btn btn-sm btn-outline-danger ms-auto';
+    remove.textContent = 'Remove';
+    remove.addEventListener('click', () => item.remove());
+    item.append(checkbox, label, remove);
+    if (taskList.querySelector('.muted')) taskList.innerHTML = '';
+    taskList.appendChild(item);
+    taskInput.value = '';
+    taskInput.focus();
+  });
+</script>
+</body>
+</html>
